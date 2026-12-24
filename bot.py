@@ -1396,7 +1396,7 @@ def handle_mystats(msg):
         f"📊 STATS FOR {handle}\n\n"
         f"🏅 Rank: {rank_line}\n"
         f"✅ Valid Invites: {active_count}{bonus_note}\n"
-        f"📈 Total Joined: {counts['joined']} | Left: {counts['left']} | Invalid: {counts['invalid']}\n\n"
+        f"📈 Active: {counts['active']} | Left: {counts['left']} | Disqualified: {counts['disqualified']}\n\n"
         f"🎯 Top Inviter ({MIN_TOP_INVITER_QUALIFICATION} min): {qual_line}\n"
         f"🦆 Duck Race ({DUCK_ENTRY_STEP} adds = 1 duck): {duck_line}"
     )
